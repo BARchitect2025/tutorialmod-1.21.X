@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "tutorialmod:raw_pink_garnet"
+  },
+  "result": {
+    "count": 1,
+    "id": "tutorialmod:pink_garnet"
+  }
+}
